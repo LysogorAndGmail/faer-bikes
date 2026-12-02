@@ -1,5 +1,6 @@
 pub mod app;
 pub mod components;
+pub mod server_functions;
 
 #[cfg(feature = "hydrate")]
 #[wasm_bindgen::prelude::wasm_bindgen]

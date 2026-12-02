@@ -1,7 +1,7 @@
 use leptos::prelude::*;
 use leptos_meta::*;
 use leptos_router::{components::*, StaticSegment};
-use crate::components::{Header, Home, Footer, SuccessModal}; // Импортируем ваши компоненты
+use crate::components::{Header, Home, Footer, SuccessModal, ContactForm}; // Импортируем ваши компоненты
 
 
 pub fn shell(options: LeptosOptions) -> impl IntoView {
@@ -68,6 +68,7 @@ pub fn App() -> impl IntoView {
                     // <Route path=StaticSegment("catalog") view=CatalogPage/>
                 </Routes>
             </main>
+            <ContactForm/>
             <SuccessModal/>
             <Footer/>
         </Router>

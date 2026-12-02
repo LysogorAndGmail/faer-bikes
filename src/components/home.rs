@@ -348,56 +348,5 @@ pub fn Home() -> impl IntoView {
         </div>
     </section>
 
-    // ==================== ФОРМА ОНЛАЙН-ЗАПИСИ ==================== -->
-    <section id="booking" class="py-12 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-white rounded-3xl border border-gray-200 shadow-xl p-6 sm:p-10 lg:p-12">
-            <div class="text-center max-w-xl mx-auto mb-8">
-                <span class="text-brand-accent font-semibold text-sm uppercase tracking-wider">Без очередей</span>
-                <h2 class="font-display font-extrabold text-3xl text-gray-900 mt-1">Записаться на ремонт</h2>
-                <p class="text-gray-600 text-sm mt-2">Оставьте заявку - мастер свяжется с вами в течение 15 минут, подтвердит время и ответит на вопросы.</p>
-            </div>
-
-            <form id="booking-form" class="space-y-5">
-                <div class="grid sm:grid-cols-2 gap-5">
-                    <div>
-                        <label for="client-name" class="block text-sm font-medium text-gray-700 mb-1.5">Ваше имя *</label>
-                        <input type="text" id="client-name" required placeholder="Алексей" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent outline-none transition-all"/>
-                    </div>
-                    <div>
-                        <label for="client-phone" class="block text-sm font-medium text-gray-700 mb-1.5">Телефон или Telegram *</label>
-                        <input type="text" id="client-phone" required placeholder="+7 (999) 123-45-67 или @username" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent outline-none transition-all"/>
-                    </div>
-                </div>
-
-                <div class="grid sm:grid-cols-2 gap-5">
-                    <div>
-                        <label for="bike-type" class="block text-sm font-medium text-gray-700 mb-1.5">Тип велосипеда</label>
-                        <select id="bike-type" class="w-full px-4 py-3 rounded-xl border border-gray-300 bg-white focus:ring-2 focus:ring-brand-accent focus:border-brand-accent outline-none transition-all">
-                            <option value="MTB (Горный)">MTB (Горный / Хардтейл / Двухподвес)</option>
-                            <option value="Gravel / Шоссе">Гравийный (Gravel) / Шоссейный</option>
-                            <option value="Городской / Складной">Городской / Прогулочный / Складной</option>
-                            <option value="Электровелосипед">Электровелосипед (E-Bike)</option>
-                            <option value="BMX / Детский">BMX / Подростковый / Детский</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label for="visit-date" class="block text-sm font-medium text-gray-700 mb-1.5">Желаемая дата визита</label>
-                        <input type="date" id="visit-date" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent outline-none transition-all"/>
-                    </div>
-                </div>
-
-                <div>
-                    <label for="problem-desc" class="block text-sm font-medium text-gray-700 mb-1.5">Какие работы требуются или что беспокоит?</label>
-                    <textarea id="problem-desc" rows="3" placeholder="Например: нужно сезонное ТО, скрипит задний тормоз и плохо переключается на большие звёзды..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-brand-accent focus:border-brand-accent outline-none transition-all"/>
-                </div>
-
-                <button type="submit" class="w-full py-4 px-6 rounded-xl bg-brand-accent hover:bg-brand-accentHover text-white font-semibold text-base transition-all shadow-lg shadow-orange-500/25">
-                    Отправить заявку мастеру
-                </button>
-            </form>
-        </div>
-    </section>
-
-
     }
 }
